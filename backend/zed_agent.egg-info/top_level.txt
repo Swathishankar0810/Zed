@@ -1,0 +1,15 @@
+acp_adapter
+batch_runner
+cli
+cron
+gateway
+mcp_serve
+plugins
+providers
+tools
+toolset_distributions
+trajectory_compressor
+tui_gateway
+utils
+zed_bootstrap
+zed_time

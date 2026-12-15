@@ -1,0 +1,16 @@
+.git
+.github
+node_modules
+client/node_modules
+server/node_modules
+shared/node_modules
+client/dist
+server/dist
+dist
+.env
+.env.*
+*.bak
+.DS_Store
+npm-debug.log*
+repo-assets
+free-ai-apis.pdf
