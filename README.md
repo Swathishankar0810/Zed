@@ -1,7 +1,7 @@
 # AVDE — AI Virtual Development Environment
 
-**Author:** Karthik  
-**Repository:** [github.com/karthikxa/AIOS](https://github.com/karthikxa/AIOS)
+**Author:** Swathi  
+**Repository:** [(https://github.com/Swathishankar0810/Zed)]
 
 AVDE is a self-hosted AI agent orchestration platform. It combines a Python agent engine, a web dashboard, multi-provider LLM proxy infrastructure, and a 10-pattern swarm orchestration engine into one cohesive system.
 
